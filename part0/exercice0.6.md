@@ -1,3 +1,4 @@
+```mermaid
 sequenceDiagram
     participant browser
     participant server
@@ -14,3 +15,4 @@ sequenceDiagram
 
     Note right of browser: Browser stays on the same page
     Note right of browser: JavaScript adds the new note to the page
+```
