@@ -1,6 +1,5 @@
 # Exercise 0.4: New note diagram
 
-```mermaid
 sequenceDiagram
     participant browser
     participant server
@@ -37,4 +36,3 @@ sequenceDiagram
     deactivate server
 
     Note right of browser: The browser executes the callback function and renders the notes
-```
